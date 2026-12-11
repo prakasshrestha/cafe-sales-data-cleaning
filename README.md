@@ -26,7 +26,7 @@ The raw data had:
 ## Results
 | | Before | After |
 |---|---|---|
-| Rows | 10,000 | X |
+| Rows | 10,000 | 9974|
 | Missing Item | 969 | 489 recovered, 480 labeled `Unknown` |
 | Missing Quantity / Price / Total | 479 / 533 / 502 | 0 |
 | Rows passing Total = Quantity × Price | n/a | 100% |
